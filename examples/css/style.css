@@ -1,0 +1,71 @@
+:root {
+  --fundo: #f6f8fa;
+  --cartao: #ffffff;
+  --texto: #1f2328;
+  --destaque: #1f883d;
+  --borda: #d0d7de;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fundo: #0d1117;
+    --cartao: #161b22;
+    --texto: #e6edf3;
+    --destaque: #3fb950;
+    --borda: #30363d;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 1rem;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: system-ui, sans-serif;
+}
+
+.cartao {
+  max-width: 28rem;
+  padding: 2rem;
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  background: var(--cartao);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.08);
+}
+
+.selo {
+  margin: 0;
+  color: var(--destaque);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.topicos li::marker {
+  content: "▹ ";
+  color: var(--destaque);
+}
+
+.botao {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  background: var(--destaque);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.15s ease;
+}
+
+.botao:hover {
+  transform: translateY(-2px);
+}

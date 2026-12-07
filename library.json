@@ -1,0 +1,35 @@
+{
+  "title": "Code Highlighter + GitHub Codespaces",
+  "description": "Displays code with syntax highlighting (H5P.CodeHighlighter) and a button that opens the example in GitHub Codespaces.",
+  "machineName": "H5P.CodeHighlighterGitHubCodespaces",
+  "majorVersion": 1,
+  "minorVersion": 0,
+  "patchVersion": 0,
+  "runnable": 1,
+  "embedTypes": [
+    "iframe"
+  ],
+  "author": "Jalerson Lima",
+  "license": "MIT",
+  "coreApi": {
+    "majorVersion": 1,
+    "minorVersion": 24
+  },
+  "preloadedJs": [
+    {
+      "path": "h5p-code-highlighter-github-codespaces.js"
+    }
+  ],
+  "preloadedCss": [
+    {
+      "path": "h5p-code-highlighter-github-codespaces.css"
+    }
+  ],
+  "preloadedDependencies": [
+    {
+      "machineName": "H5P.CodeHighlighter",
+      "majorVersion": 1,
+      "minorVersion": 0
+    }
+  ]
+}

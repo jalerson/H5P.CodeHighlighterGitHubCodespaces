@@ -1,0 +1,112 @@
+[
+  {
+    "name": "code",
+    "type": "library",
+    "label": "Code",
+    "importance": "high",
+    "options": [
+      "H5P.CodeHighlighter 1.0"
+    ]
+  },
+  {
+    "name": "codespaces",
+    "type": "group",
+    "label": "GitHub Codespaces",
+    "importance": "high",
+    "expanded": true,
+    "fields": [
+      {
+        "name": "repository",
+        "type": "text",
+        "label": "Repository",
+        "description": "GitHub repository in the format owner/name, e.g. jalerson/H5P.CodeHighlighterGitHubCodespaces.",
+        "regexp": {
+          "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+        }
+      },
+      {
+        "name": "branch",
+        "type": "text",
+        "label": "Branch",
+        "description": "Optional. Leave empty to use the repository's default branch.",
+        "optional": true
+      },
+      {
+        "name": "devcontainerPath",
+        "type": "text",
+        "label": "Dev container configuration path",
+        "description": "Optional. Path to a devcontainer.json inside the repository, e.g. .devcontainer/python/devcontainer.json.",
+        "optional": true
+      },
+      {
+        "name": "quickstart",
+        "type": "boolean",
+        "label": "Resume an existing codespace (quickstart)",
+        "description": "If checked, a student who already has a codespace for this repository, branch and configuration resumes it instead of creating a new one.",
+        "default": true
+      },
+      {
+        "name": "command",
+        "type": "text",
+        "label": "Run command",
+        "description": "Optional. Command shown next to the button, e.g. python examples/python/main.py",
+        "optional": true
+      },
+      {
+        "name": "position",
+        "type": "select",
+        "label": "Button position",
+        "default": "below",
+        "options": [
+          {
+            "value": "above",
+            "label": "Above the code"
+          },
+          {
+            "value": "below",
+            "label": "Below the code"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "l10n",
+    "type": "group",
+    "label": "User interface texts",
+    "importance": "low",
+    "common": true,
+    "fields": [
+      {
+        "name": "openLabel",
+        "type": "text",
+        "label": "Button text",
+        "default": "Open in GitHub Codespaces"
+      },
+      {
+        "name": "newTabNotice",
+        "type": "text",
+        "label": "New tab notice (screen readers)",
+        "default": "(opens in a new tab)"
+      },
+      {
+        "name": "commandLabel",
+        "type": "text",
+        "label": "Run command label",
+        "default": "In the codespace terminal, run:"
+      },
+      {
+        "name": "copyLabel",
+        "type": "text",
+        "label": "Copy button text",
+        "default": "Copy"
+      },
+      {
+        "name": "copiedLabel",
+        "type": "text",
+        "label": "Copied confirmation text",
+        "default": "Copied!"
+      }
+    ]
+  }
+]

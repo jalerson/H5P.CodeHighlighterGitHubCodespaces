@@ -1,0 +1,69 @@
+{
+  "semantics": [
+    {
+      "label": "Code"
+    },
+    {
+      "label": "GitHub Codespaces",
+      "fields": [
+        {
+          "label": "Repository",
+          "description": "GitHub repository in the format owner/name, e.g. jalerson/H5P.CodeHighlighterGitHubCodespaces."
+        },
+        {
+          "label": "Branch",
+          "description": "Optional. Leave empty to use the repository's default branch."
+        },
+        {
+          "label": "Dev container configuration path",
+          "description": "Optional. Path to a devcontainer.json inside the repository, e.g. .devcontainer/python/devcontainer.json."
+        },
+        {
+          "label": "Resume an existing codespace (quickstart)",
+          "description": "If checked, a student who already has a codespace for this repository, branch and configuration resumes it instead of creating a new one."
+        },
+        {
+          "label": "Run command",
+          "description": "Optional. Command shown next to the button, e.g. python examples/python/main.py"
+        },
+        {
+          "label": "Button position",
+          "default": "below",
+          "options": [
+            {
+              "label": "Above the code"
+            },
+            {
+              "label": "Below the code"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "User interface texts",
+      "fields": [
+        {
+          "label": "Button text",
+          "default": "Open in GitHub Codespaces"
+        },
+        {
+          "label": "New tab notice (screen readers)",
+          "default": "(opens in a new tab)"
+        },
+        {
+          "label": "Run command label",
+          "default": "In the codespace terminal, run:"
+        },
+        {
+          "label": "Copy button text",
+          "default": "Copy"
+        },
+        {
+          "label": "Copied confirmation text",
+          "default": "Copied!"
+        }
+      ]
+    }
+  ]
+}

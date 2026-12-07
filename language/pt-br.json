@@ -1,0 +1,68 @@
+{
+  "semantics": [
+    {
+      "label": "Código"
+    },
+    {
+      "label": "GitHub Codespaces",
+      "fields": [
+        {
+          "label": "Repositório",
+          "description": "Repositório do GitHub no formato dono/nome, ex.: jalerson/H5P.CodeHighlighterGitHubCodespaces."
+        },
+        {
+          "label": "Branch",
+          "description": "Opcional. Deixe em branco para usar a branch padrão do repositório."
+        },
+        {
+          "label": "Caminho da configuração do dev container",
+          "description": "Opcional. Caminho de um devcontainer.json dentro do repositório, ex.: .devcontainer/python/devcontainer.json."
+        },
+        {
+          "label": "Retomar codespace existente (quickstart)",
+          "description": "Se marcado, o estudante que já tiver um codespace para este repositório, branch e configuração retoma esse codespace em vez de criar um novo."
+        },
+        {
+          "label": "Comando de execução",
+          "description": "Opcional. Comando exibido ao lado do botão, ex.: python examples/python/main.py"
+        },
+        {
+          "label": "Posição do botão",
+          "options": [
+            {
+              "label": "Acima do código"
+            },
+            {
+              "label": "Abaixo do código"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Textos da interface",
+      "fields": [
+        {
+          "label": "Texto do botão",
+          "default": "Abrir no GitHub Codespaces"
+        },
+        {
+          "label": "Aviso de nova aba (leitores de tela)",
+          "default": "(abre em uma nova aba)"
+        },
+        {
+          "label": "Rótulo do comando de execução",
+          "default": "No terminal do codespace, execute:"
+        },
+        {
+          "label": "Texto do botão copiar",
+          "default": "Copiar"
+        },
+        {
+          "label": "Texto de confirmação da cópia",
+          "default": "Copiado!"
+        }
+      ]
+    }
+  ]
+}

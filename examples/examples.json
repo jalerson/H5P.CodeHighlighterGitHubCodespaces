@@ -1,0 +1,52 @@
+{
+  "repository": "jalerson/H5P.CodeHighlighterGitHubCodespaces",
+  "l10n": {
+    "openLabel": "Abrir no GitHub Codespaces",
+    "newTabNotice": "(abre em uma nova aba)",
+    "commandLabel": "No terminal do codespace, execute:",
+    "copyLabel": "Copiar",
+    "copiedLabel": "Copiado!"
+  },
+  "examples": [
+    {
+      "id": "python",
+      "title": "Python — Palavras mais frequentes",
+      "file": "examples/python/contador_palavras.py",
+      "language": "Python",
+      "command": "python examples/python/contador_palavras.py",
+      "highlightLines": "21-22"
+    },
+    {
+      "id": "html",
+      "title": "HTML — Cartão da disciplina",
+      "file": "examples/html/index.html",
+      "language": "HTML",
+      "command": "python -m http.server 8000 --directory examples",
+      "position": "above"
+    },
+    {
+      "id": "css",
+      "title": "CSS — Estilos do cartão",
+      "file": "examples/css/style.css",
+      "language": "CSS",
+      "command": "python -m http.server 8000 --directory examples",
+      "maxHeight": 360
+    },
+    {
+      "id": "javascript",
+      "title": "JavaScript — Chamadas remotas com timeout",
+      "file": "examples/javascript/requisicoes.js",
+      "language": "JavaScript",
+      "command": "node examples/javascript/requisicoes.js",
+      "highlightLines": "14-19"
+    },
+    {
+      "id": "java",
+      "title": "Java — Records e streams",
+      "file": "examples/java/Main.java",
+      "language": "Java",
+      "command": "java examples/java/Main.java",
+      "tabSize": 4
+    }
+  ]
+}
