@@ -131,7 +131,7 @@ function handle(req, res) {
       library: readOwnLibrary(),
       repository: resolveRepository(manifest),
       missingLibraries: missing,
-      examples: manifest.examples.map(({ id, title, file, language, command }) => ({ id, title, file, language, command }))
+      examples: manifest.examples.map(({ id, title, file, language }) => ({ id, title, file, language }))
     });
   }
 

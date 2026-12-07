@@ -19,15 +19,11 @@ H5P.CodeHighlighterGitHubCodespaces = (function ($, EventDispatcher) {
       branch: '',
       devcontainerPath: '',
       quickstart: true,
-      command: '',
       position: 'below'
     },
     l10n: {
       openLabel: 'Open in GitHub Codespaces',
-      newTabNotice: '(opens in a new tab)',
-      commandLabel: 'In the codespace terminal, run:',
-      copyLabel: 'Copy',
-      copiedLabel: 'Copied!'
+      newTabNotice: '(opens in a new tab)'
     }
   };
 
@@ -63,43 +59,6 @@ H5P.CodeHighlighterGitHubCodespaces = (function ($, EventDispatcher) {
   }
 
   /**
-   * Copies text to the clipboard, falling back to execCommand when the
-   * Clipboard API is unavailable (e.g. iframes without clipboard-write).
-   *
-   * @param {string} text
-   * @returns {Promise<void>}
-   */
-  function copyToClipboard(text) {
-    if (navigator.clipboard && window.isSecureContext) {
-      return navigator.clipboard.writeText(text).catch(function () {
-        return legacyCopy(text);
-      });
-    }
-    return legacyCopy(text);
-  }
-
-  function legacyCopy(text) {
-    return new Promise(function (resolve, reject) {
-      const textarea = document.createElement('textarea');
-      textarea.value = text;
-      textarea.setAttribute('readonly', '');
-      textarea.style.position = 'fixed';
-      textarea.style.opacity = '0';
-      document.body.appendChild(textarea);
-      textarea.select();
-      try {
-        document.execCommand('copy') ? resolve() : reject(new Error('copy failed'));
-      }
-      catch (error) {
-        reject(error);
-      }
-      finally {
-        document.body.removeChild(textarea);
-      }
-    });
-  }
-
-  /**
    * @class
    * @param {object} params Content parameters (see semantics.json).
    * @param {number} contentId
@@ -128,7 +87,7 @@ H5P.CodeHighlighterGitHubCodespaces = (function ($, EventDispatcher) {
   };
 
   /**
-   * Builds the button bar (Codespaces link + optional run command).
+   * Builds the button bar with the Codespaces link.
    *
    * @returns {jQuery}
    */
@@ -162,36 +121,6 @@ H5P.CodeHighlighterGitHubCodespaces = (function ($, EventDispatcher) {
       $link.addClass('h5p-chgc-button-text').empty().text(l10n.openLabel);
       self.trigger('resize');
     }).appendTo($link);
-
-    const command = (this.params.codespaces.command || '').trim();
-    if (command) {
-      const $command = $('<div>', { 'class': 'h5p-chgc-command' }).appendTo($bar);
-      $('<span>', { 'class': 'h5p-chgc-command-label', text: l10n.commandLabel }).appendTo($command);
-      $('<code>', { text: command }).appendTo($command);
-
-      const $copy = $('<button>', {
-        type: 'button',
-        'class': 'h5p-chgc-copy',
-        text: l10n.copyLabel
-      }).appendTo($command);
-
-      const $status = $('<span>', {
-        'class': 'h5p-chgc-copy-status',
-        role: 'status',
-        'aria-live': 'polite'
-      }).appendTo($command);
-
-      $copy.on('click', function () {
-        copyToClipboard(command).then(function () {
-          $status.text(l10n.copiedLabel);
-          setTimeout(function () {
-            $status.text('');
-          }, 2000);
-        }).catch(function () {
-          $status.text('');
-        });
-      });
-    }
 
     return $bar;
   };

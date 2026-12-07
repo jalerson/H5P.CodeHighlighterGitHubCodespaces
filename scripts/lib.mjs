@@ -188,7 +188,6 @@ export function buildContentParams(example, { repository, l10n = {} }) {
       branch: example.branch || '',
       devcontainerPath: example.devcontainerPath || '',
       quickstart: example.quickstart !== false,
-      command: example.command || '',
       position: example.position || 'below'
     },
     l10n: { ...l10n, ...(example.l10n || {}) }

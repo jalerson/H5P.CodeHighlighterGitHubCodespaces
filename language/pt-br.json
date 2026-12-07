@@ -23,10 +23,6 @@
           "description": "Se marcado, o estudante que já tiver um codespace para este repositório, branch e configuração retoma esse codespace em vez de criar um novo."
         },
         {
-          "label": "Comando de execução",
-          "description": "Opcional. Comando exibido ao lado do botão, ex.: python examples/python/main.py"
-        },
-        {
           "label": "Posição do botão",
           "options": [
             {
@@ -49,18 +45,6 @@
         {
           "label": "Aviso de nova aba (leitores de tela)",
           "default": "(abre em uma nova aba)"
-        },
-        {
-          "label": "Rótulo do comando de execução",
-          "default": "No terminal do codespace, execute:"
-        },
-        {
-          "label": "Texto do botão copiar",
-          "default": "Copiar"
-        },
-        {
-          "label": "Texto de confirmação da cópia",
-          "default": "Copiado!"
         }
       ]
     }

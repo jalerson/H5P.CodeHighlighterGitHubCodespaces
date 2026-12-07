@@ -4,7 +4,7 @@
 
 Tipo de conteúdo H5P (`H5P.CodeHighlighterGitHubCodespaces`) que envolve o
 [H5P.CodeHighlighter](https://github.com/DegrangeM/H5P.CodeHighlighter) e acrescenta, ao código com
-*syntax highlighting*, um botão **Open in GitHub Codespaces** e o comando para executar o exemplo.
+*syntax highlighting*, um botão **Open in GitHub Codespaces**.
 
 ![Player de desenvolvimento exibindo o exemplo HTML](docs/player.png)
 
@@ -20,8 +20,8 @@ O componente tem três grupos de campos (veja [`semantics.json`](semantics.json)
 | Campo | Descrição |
 |---|---|
 | **Código** | Um subconteúdo `H5P.CodeHighlighter 1.0` completo (linguagem, código, destaque de linhas, altura máxima…). |
-| **GitHub Codespaces** | Repositório (`dono/nome`), branch, caminho do `devcontainer.json`, `quickstart`, comando de execução e posição do botão. |
-| **Textos da interface** | Rótulos do botão e do comando (traduzíveis; há tradução `pt-br`). |
+| **GitHub Codespaces** | Repositório (`dono/nome`), branch, caminho do `devcontainer.json`, `quickstart` e posição do botão (acima ou abaixo do código). |
+| **Textos da interface** | Texto do botão e aviso de nova aba para leitores de tela (traduzíveis; há tradução `pt-br`). |
 
 O botão aponta para `https://codespaces.new/<dono>/<repo>[/tree/<branch>]?quickstart=1[&devcontainer_path=…]`
 e sempre abre em nova aba, já que o Codespaces não pode ser carregado dentro do iframe do H5P.

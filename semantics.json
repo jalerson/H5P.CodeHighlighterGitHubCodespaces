@@ -46,13 +46,6 @@
         "default": true
       },
       {
-        "name": "command",
-        "type": "text",
-        "label": "Run command",
-        "description": "Optional. Command shown next to the button, e.g. python examples/python/main.py",
-        "optional": true
-      },
-      {
         "name": "position",
         "type": "select",
         "label": "Button position",
@@ -88,24 +81,6 @@
         "type": "text",
         "label": "New tab notice (screen readers)",
         "default": "(opens in a new tab)"
-      },
-      {
-        "name": "commandLabel",
-        "type": "text",
-        "label": "Run command label",
-        "default": "In the codespace terminal, run:"
-      },
-      {
-        "name": "copyLabel",
-        "type": "text",
-        "label": "Copy button text",
-        "default": "Copy"
-      },
-      {
-        "name": "copiedLabel",
-        "type": "text",
-        "label": "Copied confirmation text",
-        "default": "Copied!"
       }
     ]
   }

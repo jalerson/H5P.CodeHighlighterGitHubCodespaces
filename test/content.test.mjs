@@ -27,14 +27,13 @@ test('encodeH5PText round-trips through CodeMirror.H5P.decode', () => {
   }
 });
 
-test('every example has a unique id, an existing file and a command', () => {
+test('every example has a unique id and an existing file', () => {
   const ids = new Set();
   for (const example of manifest.examples) {
     assert.ok(!ids.has(example.id), `id duplicado: ${example.id}`);
     ids.add(example.id);
     assert.match(example.id, /^[\w-]+$/);
     assert.ok(existsSync(path.join(ROOT, example.file)), example.file);
-    assert.ok(example.command, `${example.id} sem comando`);
   }
 });
 

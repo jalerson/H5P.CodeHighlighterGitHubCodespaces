@@ -5,8 +5,7 @@ Guia para agentes de IA que trabalham neste repositório.
 ## O que é
 
 Uma **biblioteca H5P** (`H5P.CodeHighlighterGitHubCodespaces`) que envolve o `H5P.CodeHighlighter 1.0`
-(subconteúdo via campo `library`) e acrescenta um botão "Open in GitHub Codespaces" (`https://codespaces.new/...`)
-e, opcionalmente, o comando para executar o exemplo. O repositório também é um template do GitHub
+(subconteúdo via campo `library`) e acrescenta um botão "Open in GitHub Codespaces" (`https://codespaces.new/...`). O repositório também é um template do GitHub
 Codespaces com um player H5P de desenvolvimento e exemplos de código.
 
 ## Estrutura
@@ -59,8 +58,8 @@ Node.js ≥ 22.2 (usa `zlib.crc32`). Sem bundler, sem transpilação: o JS da bi
   (equivalente ao `htmlspecialchars` com *double encode*), pois o CodeHighlighter chama
   `CodeMirror.H5P.decode`.
 - **Exemplos:** um arquivo por exemplo em `examples/<linguagem>/`, registrado em `examples/examples.json`
-  com `id`, `title`, `file`, `language` (valor aceito pelo `semantics.json` do H5P.CodeHighlighter),
-  `command` e, opcionalmente, `highlightLines`, `maxHeight`, `tabSize`, `position`, `devcontainerPath`.
+  com `id`, `title`, `file`, `language` (valor aceito pelo `semantics.json` do H5P.CodeHighlighter)
+  e, opcionalmente, `highlightLines`, `maxHeight`, `tabSize`, `position`, `devcontainerPath`.
   Exemplos devem rodar sem dependências extras; o CI executa Python, JavaScript e Java.
   Ao adicionar um exemplo executável, acrescente-o ao passo "Executar exemplos" do CI.
 

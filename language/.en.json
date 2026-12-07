@@ -23,10 +23,6 @@
           "description": "If checked, a student who already has a codespace for this repository, branch and configuration resumes it instead of creating a new one."
         },
         {
-          "label": "Run command",
-          "description": "Optional. Command shown next to the button, e.g. python examples/python/main.py"
-        },
-        {
           "label": "Button position",
           "default": "below",
           "options": [
@@ -50,18 +46,6 @@
         {
           "label": "New tab notice (screen readers)",
           "default": "(opens in a new tab)"
-        },
-        {
-          "label": "Run command label",
-          "default": "In the codespace terminal, run:"
-        },
-        {
-          "label": "Copy button text",
-          "default": "Copy"
-        },
-        {
-          "label": "Copied confirmation text",
-          "default": "Copied!"
         }
       ]
     }
